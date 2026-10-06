@@ -1,6 +1,5 @@
 # LEGO F1 car
 F1 car in the lego style modeled in blender.
-This was my very first project in blender - this project took about 50 hours (trial and error time included). 
 
 https://github.com/user-attachments/assets/722df4d2-70e2-4ea6-ab4f-c22e720087c4
 
